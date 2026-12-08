@@ -693,7 +693,7 @@ int main() {
 ### Output Unguided :
 
 ##### Output 
-![Screenshot Output Unguided 1_1](https://github.com/(username github kalian)/(nama repository github kalian)/blob/main/(path folder menyimpan screenshot output)/(nama file screenshot output).png)
+![Screenshot Output Unguided 1](https://github.com/Hazell3/1090825000056_Andhika-Nur-Pratama_Smstr3/blob/main/Pertemuan11%2612_Modul10/Unguided/Bstree1/Output%20Unguided%201.png)
 
 Program ini mengimplementasikan ADT Binary Search Tree (BST) menggunakan linked list yang terdiri dari fungsi alokasi, insertNode, findNode, dan printInorder. Data 1, 2, 6, 4, 5, 3, 6, 7 dimasukkan secara rekursif sesuai aturan BST dengan mengabaikan nilai duplikat, sehingga penelusuran In-Order (Left–Root–Right) menampilkan output terurut 1 - 2 - 3 - 4 - 5 - 6 - 7 -.
 
@@ -823,7 +823,7 @@ int main() {
 ### Output Unguided :
 
 ##### Output
-![Screenshot Output Unguided 2_1](https://github.com/(username github kalian)/(nama repository github kalian)/blob/main/(path folder menyimpan screenshot output)/(nama file screenshot output).png)
+![Screenshot Output Unguided 2](https://github.com/Hazell3/1090825000056_Andhika-Nur-Pratama_Smstr3/blob/main/Pertemuan11%2612_Modul10/Unguided/Bstree2/Output%20Unguided%202.png)
 
 Program ini menambahkan tiga fungsi rekursif pada ADT BST, yaitu hitungJumlahNode untuk menghitung total node, hitungTotalInfo untuk menjumlahkan seluruh nilai node, dan hitungKedalaman untuk mencari kedalaman maksimal tree. Dari data yang sama dengan Latihan 1, program menghasilkan kedalaman 5, jumlah node 7, dan total nilai 28.
 
@@ -921,7 +921,7 @@ int main() {
 ### Output Unguided :
 
 ##### Output
-![Screenshot Output Unguided 3_1](https://github.com/(username github kalian)/(nama repository github kalian)/blob/main/(path folder menyimpan screenshot output)/(nama file screenshot output).png)
+![Screenshot Output Unguided 3](https://github.com/Hazell3/1090825000056_Andhika-Nur-Pratama_Smstr3/blob/main/Pertemuan11%2612_Modul10/Unguided/Bstree3/Output%20Unguided%203.png)
 
 Program ini membentuk BST dengan urutan input 6, 4, 7, 2, 5, 1, 3, lalu mencetaknya secara rekursif menggunakan printPreOrder (Root–Left–Right) dan printPostOrder (Left–Right–Root). Hasilnya, Pre-Order menampilkan 6 - 4 - 2 - 1 - 3 - 5 - 7 - dan Post-Order menampilkan 1 - 3 - 2 - 5 - 4 - 7 - 6 -.
 
