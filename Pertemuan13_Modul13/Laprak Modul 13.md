@@ -1348,8 +1348,8 @@ int main() {
 
 ### Output Unguided 1 :
 
-##### Output 1
-![Screenshot Output Unguided 1_1](https://github.com/(username github kalian)/(nama repository github kalian)/blob/main/(path folder menyimpan screenshot output)/(nama file screenshot output).png)
+##### Output
+![Screenshot Output Unguided 1](https://github.com/Hazell3/1090825000056_Andhika-Nur-Pratama_Smstr3/blob/main/Pertemuan13_Modul13/Unguided/Multilist/Output%20Unguided%201.png)
 
 Program ini menjelaskan multi linked list, yaitu list yang tiap elemen induknya (misalnya pegawai) menyimpan list anak sendiri di field lanak, sehingga ada dua level list yang saling terhubung. Induk dan anak sama-sama doubly linked list (next dan prev). Karena itu, untuk menambah atau menghapus anak, induknya harus dicari dulu dengan findElm. Fungsi insert dan delete bekerja dengan menyambung atau melepas pointer, dengan perhatian khusus pada kasus list kosong, satu elemen, dan elemen di ujung. Saat induk dihapus lewat delP atau delAll, semua anaknya dihapus dulu baru induknya di-delete. Di main.cpp, program membuat 3 induk, mengisi anaknya, lalu mengetes delLastAnak, delPAnak, delP, dan delAll.
 
@@ -1578,8 +1578,8 @@ int main()
 ```
 ### Output Unguided 2 :
 
-##### Output 1
-![Screenshot Output Unguided 2_1](https://github.com/(username github kalian)/(nama repository github kalian)/blob/main/(path folder menyimpan screenshot output)/(nama file screenshot output).png)
+##### Output
+![Screenshot Output Unguided 2](https://github.com/Hazell3/1090825000056_Andhika-Nur-Pratama_Smstr3/blob/main/Pertemuan13_Modul13/Unguided/CircularList/Output%20Unguided%202.png)
 
 Program ini menjelaskan circular list data mahasiswa, yaitu singly linked list yang elemen terakhirnya menunjuk kembali ke First, sehingga tidak ada Nil di ujung dan list kosong ditandai dengan First == Nil. Karena melingkar, pencarian (findElm, berdasarkan NIM) dan pencetakan (printInfo) memakai do-while (P != First) supaya berhenti setelah satu putaran. Setiap insert atau delete di awal atau akhir juga harus memperbarui elemen terakhir agar lingkarannya tetap utuh. Di main.cpp, fungsi createData membuat elemen dari data input, lalu data dimasukkan dengan insertFirst, insertLast, dan insertAfter. Hasil akhirnya terurut NIM 01 sampai 08 seperti Gambar 13-11.
 
